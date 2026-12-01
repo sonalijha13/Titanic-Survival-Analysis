@@ -285,11 +285,9 @@ Kaggle Titanic Competition for providing the dataset.
 Scikit-learn Documentation for machine learning tools and resources.
 Streamlit Documentation for application development resources.
 The Python data science community for valuable learning resources.
+
 👨‍💻 Author
+   Sonali kumari
 
-Your Name
-
-GitHub: Your GitHub Profile
-LinkedIn: Your LinkedIn Profile
 
 ⭐ If you find this project useful, consider giving the repository a star!
